@@ -1,0 +1,21 @@
+{
+  "name": "Vaycoin Official List",
+  "logoURI": "https://raw.githubusercontent.com/tatagaevislam-spec/vaycoinlist/main/logo.png",
+  "keywords": ["vaycoin", "defi", "erc20", "sushiswap"],
+  "timestamp": "2025-08-25T00:00:00.000Z",
+  "tokens": [
+    {
+      "chainId": 137,
+      "address": "0xD64C4e3503c777e65Bc82828DADb9145d6Df4799",
+      "name": "Vaycoin",
+      "symbol": "VAY",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/tatagaevislam-spec/vaycoinlist/main/logo.png"
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
